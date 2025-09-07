@@ -1,6 +1,3 @@
-Great — here’s a **draft `Examples.md`** you can drop into your wiki alongside `Home.md` and `Units-and-Quantities-Principles.md`. I’ve kept the style consistent with the rest.
-
----
 
 # Examples
 
