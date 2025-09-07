@@ -44,27 +44,27 @@ d = 25.4:mm:;
 ```
 4. Refinements
 
-    Refinements are semantic subtypes of a dimension.
-    A refinement adds meaning (e.g. height vs width) without changing the underlying dimension.
-    A refinement provides an extra level of type safety where required.
+    - Refinements are semantic subtypes of a dimension.
+    - A refinement adds meaning (e.g. height vs width) without changing the underlying dimension.
+    - A refinement provides an extra level of type safety where required.
 
-Rules
+    Rules
 
-    A height can be initialised from an anonymous Length.
-    A width can be initialised from an anonymous Length or another width.
-    A height cannot be initialised directly from a width.
-    Multiplication/division that changes the dimension always produces an anonymous result.
+    - A height can be initialised from an anonymous Length.
+    - A width can be initialised from an anonymous Length or another width.
+    - A height cannot be initialised directly from a width.
+    - Multiplication/division that changes the dimension always produces an anonymous result.
 
 5. Numeric Literals
 
-    An integer literal is assigned the smallest integer type that can exactly hold it.
+   - An integer literal is assigned the smallest integer type that can exactly hold it.
 
-Examples
-
-1     → int8
-256   → int16
-70000 → int32
-
+    Examples
+   ```
+   1     → int8
+   256   → int16
+   70000 → int32
+   ```
     This avoids unnecessary narrowing conversions.
     Floating point literals follow similar principles, but details require care.
 
