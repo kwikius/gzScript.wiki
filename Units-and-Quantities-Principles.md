@@ -26,16 +26,16 @@ Square root L = { L:1/2 }
 
 Examples
 ```
-unit m   = ( {L:1}, scale=1 )
-unit s   = ( {T:1}, scale=1 )
-unit in  = ( {L:1}, scale=254/10000 )   // 0.0254 m
+unit m   = ( {L:1}, conversion_factor ={1/1,0/1} )
+unit s   = ( {T:1}, conversion_factor ={1/1,0/1} )
+unit in  = ( {L:1}, conversion_factor ={254/10000,1/1} )   // 0.0254 m
 unit mph = :mi/h:                        // alias expands to scale factor × SI
 ```
 3. Quantities
 
-    A quantity = (numeric value of some type T  , unit).
-    Numeric type and unit type are both part of the type system.
-    The default si quantities are known as anonymous quantities.
+    - A quantity = (numeric value of some type T  , unit).
+    - Numeric type and unit type are both part of the type system.
+    - The default si quantities are known as anonymous quantities.
 
 Examples
 ```
@@ -65,8 +65,8 @@ d = 25.4:mm:;
    256   → int16
    70000 → int32
    ```
-    This avoids unnecessary narrowing conversions.
-    Floating point literals follow similar principles, but details require care.
+   - This avoids unnecessary narrowing conversions.
+   - Floating point literals follow similar principles, but details require care.
 
 6. Operations
 
