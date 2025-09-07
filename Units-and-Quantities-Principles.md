@@ -33,9 +33,12 @@ Square root L = { L:1/2 }
 
 Examples
 ```
-unit m   = ( {L:1}, conversion_factor ={1/1,0/1} )
-unit s   = ( {T:1}, conversion_factor ={1/1,0/1} )
-unit in  = ( {L:1}, conversion_factor ={254/10000,1/1} )   // 0.0254 m
+unit m  = ( {L:1}, conversion_factor ={multiplier = 1/1, exponent = 0/1} )
+unit s  = ( {T:1}, conversion_factor ={multiplier = 1/1, exponent =0/1} )
+unit in = ( {L:1}, conversion_factor ={multiplier = 127/50, exponent = -2/1} )   // 0.0254 m
+unit mi = ( {L:1}, conversion_factor = {multiplier = 463/250, exponent = 3/1} )
+unit h  = ( {T:1}, conversion_factor ={multiplier = 18/5, exponent =3/1} )
+
 unit mph = :mi/h:                        // alias expands to scale factor × SI
 ```
 3. Quantities
