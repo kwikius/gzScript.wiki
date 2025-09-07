@@ -19,10 +19,10 @@ Square root L = { L:1/2 }
 
 2. Units
 
-    A unit = (dimension, scale factor).
-    A scaling factor = {rational multiplier,rational exponent}
+    A unit = (dimension, conversion factor).
+    A conversion factor = {rational multiplier,rational exponent}
     SI base units always have a multiplier = 1/1 and an exponent = 0/1.
-    Non-SI units are defined by a rational scale factor relative to SI.
+    Non-SI units are defined by a conversion factor relative to SI.
 
 Examples
 ```
