@@ -3,7 +3,7 @@
 
 Units and Quantities – Design Principles (Draft)
 
-This page outlines the draft design rules for quantities and units in gzScript. The aim is to provide a strongly typed, SI-first system that prevents errors while staying expressive enough for simulation scripting.
+This page outlines the draft design rules for quantities and units in gzScript. The aim is to provide a strongly typed, S.I. oriented system that prevents errors while staying expressive enough for simulation scripting.
 1. Dimensions
 
     A dimension is represented as a mapping from base dimensions → rational exponents.
@@ -18,8 +18,9 @@ Square root L = { L:1/2 }
 
 2. Units
 
-    A unit = (dimension, scaling factor).
-    SI base units always have scale = 1.
+    A unit = (dimension, scale factor).
+    A scaling factor = {rational multiplier,rational exponent}
+    SI base units always have a multiplier = 1/1 and an exponent = 0/1.
     Non-SI units are defined by a rational scale factor relative to SI.
 
 Examples
