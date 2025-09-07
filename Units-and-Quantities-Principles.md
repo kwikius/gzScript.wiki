@@ -8,7 +8,7 @@ This page outlines the draft design rules for quantities and units in gzScript. 
 1. Numerics
 
    Numerics are the most primitive Quantities.  Numerics can be integers or floating point types.
-   Numerics may be refined as Quantities. 
+   Numerics may be further refined into other Quantities. 
 
 1. Dimensions
 
