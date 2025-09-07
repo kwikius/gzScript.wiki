@@ -11,10 +11,11 @@ This page outlines the draft design rules for quantities and units in gzScript. 
     Tuples need not be ordered; lookup is by base dimension.
 
 Examples
-
+```
 Length        = { L:1 }
 Velocity      = { L:1, T:-1 }
 Square root L = { L:1/2 }
+```
 
 2. Units
 
@@ -24,26 +25,28 @@ Square root L = { L:1/2 }
     Non-SI units are defined by a rational scale factor relative to SI.
 
 Examples
-
+```
 unit m   = ( {L:1}, scale=1 )
 unit s   = ( {T:1}, scale=1 )
 unit in  = ( {L:1}, scale=254/10000 )   // 0.0254 m
 unit mph = :mi/h:                        // alias expands to scale factor × SI
-
+```
 3. Quantities
 
     A quantity = (numeric value × unit).
     Numeric type and unit type are both part of the type system.
+    The default si quantities are known as anonymous quantities.
 
 Examples
-
+```
 v = 5:m/s:;
 d = 25.4:mm:;
-
+```
 4. Refinements
 
     Refinements are semantic subtypes of a dimension.
     A refinement adds meaning (e.g. height vs width) without changing the underlying dimension.
+    A refinement provides an extra level of type safety where required.
 
 Rules
 
