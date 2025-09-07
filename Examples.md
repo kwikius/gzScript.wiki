@@ -96,6 +96,3 @@ pressure = force / area;   // 5:Pa:
 
 This page is a **living draft**. More examples will be added as `gzScript` features evolve.
 
----
-
-Would you like me to also prepare a **`Design-Notes.md` wiki page** where you can log open questions (like integer literal promotion, or how refinements interact with comparisons)? That might help keep track of the evolving semantics.
