@@ -11,8 +11,11 @@ This page shows example usage of `gzScript` for units and quantities.
 length = 25.4:mm:;    // 25.4 mm
 distance = 1:m:;      // 1 metre
 
-// automatic SI conversion
-sum = length + distance;   // = 1.0254:m:
+// automatic SI conversion. According to the conversion rules the result has the finest grained unit.
+sum = length + distance; 
+assert ( unit(sum) == :mm:;   
+assert ( sum == 1025.4:mm);
+assert ( numeric_value(sum) == 1025.4);
 ```
 
 ---
