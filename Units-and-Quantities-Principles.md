@@ -6,13 +6,16 @@ Units and Quantities – Design Principles (Draft)
 This page outlines the draft design rules for quantities and units in gzScript. The aim is to provide a strongly typed, S.I. oriented system that prevents errors while staying expressive enough for simulation scripting.
 
 1. Numerics
-   Numerics are the most primitive entities.  Numerics can be integers or floating point types.
+
+   Numerics are the most primitive Quantities.  Numerics can be integers or floating point types.
+   Numerics may be refined as Quantities. 
 
 1. Dimensions
 
-    A dimension is represented as a mapping from base dimensions → rational exponents.
-    Each base dimension is unique. If a base dimension is not present, its exponent is 0.
-    Tuples need not be ordered; lookup is by base dimension.
+    - A dimension is represented as a mapping from base dimensions → rational exponents.
+    - Each base dimension is unique. If a base dimension is not present, its exponent is 0.
+    - Tuples need not be ordered; lookup is by base dimension.
+    - Dimensions may be simpleDimensions or customDimensions
 
 Examples
 ```
