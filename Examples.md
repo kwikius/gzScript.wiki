@@ -61,10 +61,11 @@ phi = 180:deg:;
 theta = 3.14159:rad:;
 
 // explicit conversion deg → rad
-phi_r = phi:rad:;
+phi_r::rad: = phi;
 
-// ok: radians interchangeable with dimensionless
-x = sin(theta);
+x = sin(theta); // ok: sin takes an angle as argument
+y = sin(0.1);  // ok sin takes radian as argument , radian is convertible from numeric
+z = sin(phi/2);  // ok degrees are an angle
 ```
 
 ---
