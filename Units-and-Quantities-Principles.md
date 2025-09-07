@@ -14,7 +14,7 @@ This page outlines the draft design rules for quantities and units in gzScript. 
 
     - A dimension is represented as a mapping from base dimensions → rational exponents.
     - Each base dimension is unique. If a base dimension is not present, its exponent is 0.
-    - Tuples need not be ordered; lookup is by base dimension.
+    - Tuples representing dimensions need not be ordered; lookup is by base dimension.
     - Dimensions may be simpleDimensions or customDimensions
 
 Examples
