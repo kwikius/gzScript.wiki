@@ -165,9 +165,3 @@ y = sin(theta);   // requires conversion deg → rad
 ## Status
 
 This page is a **living draft**. The rules here will evolve as `gzScript` matures.
-
----
-
-👉 Once you paste this into your wiki as `Units-and-Quantities-Principles.md`, the link from `Home.md` will work right away.
-
-Do you want me to also give you a **tiny `Examples.md` wiki page** so you’ve got a placeholder for showing off future gzScript snippets?
