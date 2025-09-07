@@ -43,7 +43,7 @@ unit mph = :mi/h:                        // alias expands to scale factor × SI
 ```
 3. Quantities
 
-    - A quantity = (numeric value of some type T  , unit).
+    - A quantity = (numeric value of some numeric type T  , unit).
     - Numeric type and unit type are both part of the type system.
     - The default si quantities are known as anonymous quantities.
 
