@@ -5,6 +5,12 @@
 
 ---
 
+## Motivation
+
+Working with simulations in Gazebo is quite hard. The xml syntax used is verbose and inflexible.  There is a lot of repetition. Surely there is a more concise and expressive way to write simulations. So that is what this work is about.
+
+---
+
 ## Contents
 
 * [Design Principles](./Units-and-Quantities-Principles)
